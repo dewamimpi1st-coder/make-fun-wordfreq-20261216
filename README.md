@@ -27,10 +27,10 @@ those final words are materialised as strings.
 
 ```sh
 # harness mode: /input/<id>.in -> /output/<id>.out
-node main.mjs
+node main.ts
 
 # stdin -> stdout (public sample)
-printf 'beta alpha beta gamma alpha beta\ndelta alpha\n' | node main.mjs
+printf 'beta alpha beta gamma alpha beta\ndelta alpha\n' | node main.ts
 # alpha 3
 # beta 3
 # delta 1
